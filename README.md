@@ -1,5 +1,7 @@
 # Bakaláři API verze 3
 
+
+
 Analýza třetí verze API školního systému Bakaláři.
 
 Toto rozhraní (tedy API) primárně slouží ke komunikaci mezi mobilní aplikací
